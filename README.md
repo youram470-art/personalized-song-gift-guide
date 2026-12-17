@@ -7,6 +7,10 @@ An open-source collection of songwriting prompts, structured lyric templates, an
 Want to draft custom song lyrics with a loved one's name, occasion, and real memories before recording?
 - **[Free Personalized Song Lyrics Generator](https://memoriessong.com/song-lyrics-generator)** — Instant Verse / Pre-Chorus / Chorus / Bridge / Outro builder in English, Spanish, and Portuguese (free, no signup).
 
+
+- **[Interactive Custom Song Cost Calculator (2026)](https://memoriessong.com/custom-song-cost-calculator)** — Calculate exact totals with rush fees, revisions, and lyric posters across Memories Song ($29), ForeverSongs, Unique Song, Songlorious, and Songfinch.
+- **[2026 Honest Comparison: Songfinch vs Songlorious vs ForeverSongs vs Memories Song](https://memoriessong.com/blog/best-custom-song-company-comparison-2026)**
+
 ## Songwriting Story Prompt Checklist
 
 When commissioning or writing a custom song gift, include these four ingredients for maximum emotional impact:
